@@ -103,4 +103,4 @@ bash scripts/build-local.sh
 
 Tokly 的采集能力基于 [missuo/tokens](https://github.com/missuo/tokens)，固定的上游源码、修改记录和原始许可证保存在 [Collector/vendor](Collector/vendor)。感谢上游作者与贡献者。
 
-本项目采用 [MIT License](LICENSE)。第三方组件保留各自许可证，详见[第三方许可](distribution/ThirdPartyNotices.txt)。
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE)。第三方组件保留各自许可证，详见[第三方许可](distribution/ThirdPartyNotices.txt)。
