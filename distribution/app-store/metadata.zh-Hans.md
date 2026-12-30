@@ -7,7 +7,7 @@
 - 类别：开发者工具
 - 价格：免费，无内购
 - 平台：macOS 14及以上，Apple Silicon
-- 支持邮箱：393156845@qq.com
+- 支持邮箱：hello@quantport.cloud
 - 支持URL：待公开发布
 - 隐私政策URL：待公开发布
 - 首批沙盒验证来源：Codex、Claude Code、OpenCode；其他来源不得在提交描述中宣称已支持，除非完成对应授权映射和验证。

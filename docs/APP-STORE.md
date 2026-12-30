@@ -64,7 +64,7 @@ helper使用app-sandbox与inherit，主应用使用sandbox、user-selected read-
 
 ## 上架资料与剩余门槛
 
-用户已确定首版免费，公开支持邮箱为393156845@qq.com。草稿位于[distribution/app-store](../distribution/app-store/)。
+用户已确定首版免费，公开支持邮箱为hello@quantport.cloud。草稿位于[distribution/app-store](../distribution/app-store/)。
 
 - 决定正式版是否接受上述OpenCode关闭状态限制；提交前文案和审核说明必须明确，不能宣称所有状态均可后台读取。
 - macOS14实际运行验证；目前实测机器为macOS26。
